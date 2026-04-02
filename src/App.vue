@@ -47,16 +47,5 @@
 </template>
 
 <script>
-export default {
-  data() {
-    return {
-      isOpen: false
-    }
-  },
-  methods: {
-    toggleMenu() {
-      this.isOpen = !this.isOpen;
-    }
-  }
-}
+
 </script>
