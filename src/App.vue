@@ -93,12 +93,7 @@ const toggleMenu = () => { menuOpen.value = !menuOpen.value }
       </ul>
     </div>
 
-    <!-- <div class="relative z-10 container mx-auto max-w-[1206px] px-[20px] mt-100">
-      <div class="relative w-full h-auto md:h-[500px] lg:h-[520px] rounded-[12px] md:rounded-[20px] overflow-hidden shadow-2xl">
-      <video src="C:\vue\p1\src\assets\2-BAYU5qqe.mp4" class="w-full h-full object-cover" autoplay loop playsinline></video>
-      <button class="absolute bottom-4 right-4 bg-black/60 text-white px-3 py-2 rounded-full backdrop-blur-sm hover:bg-black/80 transition">Unmute</button>
-      </div>
-    </div> -->
+  
   </header>
   <div class="mt-16">
     <RouterView />
